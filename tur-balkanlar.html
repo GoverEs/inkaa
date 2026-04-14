@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Büyük Balkan Turu | Inka Tur</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .tour-detail-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; margin-top: 3rem; }
+        .tour-section { background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.05); margin-bottom: 2rem; }
+        .tour-section h2 { color: var(--secondary); margin-bottom: 1.5rem; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        
+        .day-item { margin-bottom: 1.5rem; }
+        .day-item h4 { color: #8b4513; font-size: 1.2rem; margin-bottom: 5px; } /* Balkanlar için toprak/ahşap tonu */
+        .day-item p { color: #64748b; font-size: 0.95rem; }
+
+        .service-list { list-style: none; }
+        .service-list li { margin-bottom: 10px; display: flex; align-items: center; gap: 10px; color: #334155; }
+        .service-list li.included::before { content: "⭐"; }
+        .service-list li.excluded::before { content: "❌"; }
+
+        .price-box { background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); position: sticky; top: 120px; text-align: center; height: fit-content; border-top: 5px solid #8b4513; }
+        .price-box h3 { font-size: 2.8rem; color: #8b4513; margin: 15px 0; }
+
+        @media (max-width: 992px) {
+            .tour-detail-grid { grid-template-columns: 1fr; }
+            .price-box { position: static; order: -1; margin-bottom: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <a href="https://wa.me/905325832888" class="whatsapp-btn" target="_blank">💬</a>
+<nav class="navbar">
+    <div class="logo">
+        <a href="index.html">
+            <img src="../images/logo.png" alt="Inka Tur">
+        </a>
+    </div>
+
+    <!-- Hamburger sadece mobil -->
+    <div class="hamburger">☰</div>
+
+    <!-- Menü -->
+<ul class="menu">
+    <li><a href="/">Anasayfa</a></li>
+    <li><a href="/turlar.html">Turlar</a></li>
+    <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+    <li><a href="/iletisim.html">İletişim</a></li>
+</ul>
+</nav>
+<!-- BLUR ARKA PLAN -->
+<div class="overlay-menu" id="overlay"></div>
+<header class="hero" style="--hero-overlay-start: rgba(9, 18, 33, 0.35); --hero-overlay-end: rgba(9, 18, 33, 0.78);">
+
+    <!-- VIDEO -->
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="../images/turlar/balkanlar1.mp4" type="video/mp4">
+    </video>
+
+    <!-- OVERLAY -->
+    <div class="overlay"></div>
+
+    <!-- CONTENT -->
+    <div class="hero-content">
+        <h1 class="typing-text">Balkanlar Turu</h1>
+        <p>Tarih ve Maviliğin Buluştuğu Nokta</p>
+
+        <a href="https://wa.me/905354402128" class="hero-btn">
+            Hemen Rezervasyon Yap
+        </a>
+    </div>
+
+    <!-- SCROLL DOWN -->
+    <div class="scroll-down">↓</div>
+
+</header>
+    <main class="container tour-detail-grid">
+        
+        <div class="tour-info">
+            <div class="tour-section">
+                <h2>🌍 Tur Hakkında</h2>
+                <p>Evlad-ı Fatihan topraklarına, tarihimizin en derin izlerini taşıyan Balkanlar'a gidiyoruz. Mostar Köprüsü'nün zarafetinden, Ohrid Gölü'nün huzuruna; Belgrad'ın hareketli caddelerinden Saraybosna'nın hüzünlü ama vakur duruşuna kadar her anı dolu dolu bir rota sizi bekliyor. Hem tanıdık lezzetler (Köfte, Börek, Traliçe) hem de büyüleyici doğa manzaralarıyla Balkanlar'ı Inka Tur farkıyla keşfedin.</p>
+            </div>
+
+            <div class="tour-section">
+                <h2>🗺️ Gün Gün Tur Programı</h2>
+                
+                <div class="day-item">
+                    <h4>1. Gün: İstanbul - Sofya - Belgrad</h4>
+                    <p>Gece hareketle sınır kapısına varış. Pasaport işlemleri sonrası Bulgaristan'ın başkenti Sofya üzerinden Sırbistan'ın kalbi Belgrad'a ulaşıyoruz. Kale Meydanı, Tuna ve Sava nehirlerinin birleştiği noktayı panoramik olarak geziyor ve otelimize yerleşiyoruz.</p>
+                </div>
+                
+                <div class="day-item">
+                    <h4>2. Gün: Saraybosna: "Avrupa'nın Kudüs'ü"</h4>
+                    <p>Sabah kahvaltısının ardından Bosna-Hersek'in başkenti Saraybosna'ya geçiyoruz. Başçarşı, Sebil, Latin Köprüsü ve savaşın izlerini taşıyan Tünel Müzesi gezilerimizi yapıyoruz. Akşam meşhur Boşnak köftesi (Cevapi) tadımı için serbest zaman.</p>
+                </div>
+
+                <div class="day-item">
+                    <h4>3. Gün: Mostar Köprüsü ve Blagaj Tekkesi</h4>
+                    <p>Zümrüt yeşili Neretva Nehri üzerine kurulu tarihi Mostar Köprüsü'nü geziyoruz. Ardından suyun kaynağındaki mistik Blagaj Tekkesi'ni ziyaret edip Adriyatik kıyılarına doğru ilerliyoruz.</p>
+                </div>
+
+                <div class="day-item">
+                    <h4>4. Gün: Adriyatik İncisi Budva ve Kotor</h4>
+                    <p>Karadağ'ın muhteşem sahil kasabaları Kotor ve Budva'yı keşfediyoruz. Orta Çağ labirent sokakları ve kale içi yaşam sizi büyüleyecek. Ardından Arnavutluk üzerinden Makedonya'ya giriş yapıyoruz.</p>
+                </div>
+
+                <div class="day-item">
+                    <h4>5. Gün: Masalsı Ohrid Gölü ve Üsküp</h4>
+                    <p>Balkanlar'ın incisi Ohrid Gölü'nde tekne turu (opsiyonel) yaptıktan sonra heykeller şehri Üsküp'e geçiyoruz. Taş Köprü, Vardar Nehri ve Eski Çarşı gezilerimizin ardından dönüş yolculuğumuz başlıyor.</p>
+                </div>
+            </div>
+
+            <div class="tour-section" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <div>
+                    <h2 style="font-size: 1.2rem;">Dahil Olan Hizmetler</h2>
+                    <ul class="service-list">
+                        <li class="included">Lüks Otobüsler ile Tüm Ulaşım</li>
+                        <li class="included">4 Gece 4 Yıldızlı Otellerde Konaklama</li>
+                        <li class="included">Günlük Açık Büfe Kahvaltılar</li>
+                        <li class="included">Profesyonel Türkçe Rehberlik</li>
+                        <li class="included">Sınır Geçiş ve Şehir Vergileri</li>
+                        <li class="included">Zorunlu Seyahat Sigortası</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 style="font-size: 1.2rem;">Dahil Olmayan Hizmetler</h2>
+                    <ul class="service-list">
+                        <li class="excluded">Yurtdışı Çıkış Harcı</li>
+                        <li class="excluded">Öğle ve Akşam Yemekleri</li>
+                        <li class="excluded">Müze ve Ören Yeri Girişleri</li>
+                        <li class="excluded">İsteğe Bağlı Ekstra Geziler</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <aside>
+            <div class="price-box">
+                <span>Vizesiz Tur Avantajı!</span>
+                <p>Kişi Başı Başlayan Fiyat</p>
+                <h3>€ 250</h3>
+                <p style="margin-bottom: 20px; color: #64748b; font-size: 0.85rem;">*Vizesiz ülkeleri kapsayan kolay rota.</p>
+                
+                <a href="https://wa.me/905354402128" class="btn btn-primary" style="width: 100%; margin-bottom: 10px; font-size: 1.1rem;">WhatsApp'tan Rezervasyon</a>
+                <a href="../iletisim.html" class="btn" style="width: 100%; background: #f1f5f9; color: var(--secondary);">Tur Detaylarını İndir</a>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+            <div class="footer-col">
+                <h3 style="color: #ff9d00;">INKA TUR</h3>
+                <p>Rumeli'nin hikayesini bizimle yazın.</p>
+            </div>
+            <div class="footer-col">
+                <h3 style="color: #ff9d00;">Kurumsal</h3>
+                <ul style="list-style: none;">
+                    <li><a href="../hakkimizda.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Hakkımızda</a></li>
+                    <li><a href="../iletisim.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 style="color: #ff9d00;">İletişim</h3>
+                <p>📞 +90 850 241 74 28</p>
+                <p>✉️ info@inkatur.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom" style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.8rem;">
+            <p>Copyright © 2026 Inka Tur. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const hamburger = document.querySelector(".hamburger");
+    const menu = document.querySelector(".navbar .menu");
+
+    hamburger.addEventListener("click", function() {
+        menu.classList.toggle("active");
+    });
+});
+</script>
+<script>
+window.addEventListener("scroll", function() {
+  const navbar = document.querySelector(".navbar");
+  if (window.scrollY > 50) {
+    navbar.classList.add("scrolled");
+  } else {
+    navbar.classList.remove("scrolled");
+  }
+});
+</script>
+<script>
+const links = document.querySelectorAll(".menu a");
+const currentUrl = window.location.pathname;
+
+links.forEach(link => {
+  if (link.getAttribute("href") === currentUrl || 
+      (currentUrl === "/" && link.getAttribute("href") === "/")) {
+    link.classList.add("active");
+  }
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const text = "Balkanlar Turu";
+  const el = document.querySelector(".typing-text");
+  const scrollDown = document.querySelector(".scroll-down");
+
+  if (!el) {
+    return;
+  }
+
+  let i = 0;
+  el.textContent = "";
+
+  function type() {
+    if (i < text.length) {
+      el.textContent += text.charAt(i);
+      i++;
+      setTimeout(type, 70);
+    }
+  }
+
+  type();
+
+  if (scrollDown) {
+    scrollDown.addEventListener("click", () => {
+      window.scrollTo({
+        top: window.innerHeight,
+        behavior: "smooth"
+      });
+    });
+  }
+});
+</script>
+</body>
+</html>

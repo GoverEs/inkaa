@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egzotik Bali & Endonezya Turu | Inka Tur</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .tour-detail-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; margin-top: 3rem; }
+        .tour-section { background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.05); margin-bottom: 2rem; }
+        .tour-section h2 { color: var(--secondary); margin-bottom: 1.5rem; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        
+        .day-item { margin-bottom: 1.5rem; }
+        .day-item h4 { color: #008080; font-size: 1.2rem; margin-bottom: 5px; } /* Bali için turkuaz tonu */
+        .day-item p { color: #64748b; font-size: 0.95rem; }
+
+        .service-list { list-style: none; }
+        .service-list li { margin-bottom: 10px; display: flex; align-items: center; gap: 10px; color: #334155; }
+        .service-list li.included::before { content: "🌴"; }
+        .service-list li.excluded::before { content: "❌"; }
+
+        .price-box { background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); position: sticky; top: 120px; text-align: center; height: fit-content; border-top: 5px solid #008080; }
+        .price-box h3 { font-size: 2.8rem; color: #008080; margin: 15px 0; }
+        .price-box span { color: #64748b; font-size: 0.9rem; }
+
+        @media (max-width: 992px) {
+            .tour-detail-grid { grid-template-columns: 1fr; }
+            .price-box { position: static; order: -1; margin-bottom: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <a href="https://wa.me/905325832888" class="whatsapp-btn" target="_blank">💬</a>
+<nav class="navbar">
+    <div class="logo">
+        <a href="index.html">
+            <img src="../images/logo.png" alt="Inka Tur">
+        </a>
+    </div>
+
+    <!-- Hamburger sadece mobil -->
+    <div class="hamburger">☰</div>
+
+    <!-- Menü -->
+<ul class="menu">
+    <li><a href="/">Anasayfa</a></li>
+    <li><a href="/turlar.html">Turlar</a></li>
+    <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+    <li><a href="/iletisim.html">İletişim</a></li>
+</ul>
+</nav>
+<header class="hero" style="--hero-overlay-start: rgba(9, 18, 33, 0.28); --hero-overlay-end: rgba(9, 18, 33, 0.56);">
+
+    <!-- VIDEO -->
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="../images/turlar/endonesia.mp4" type="video/mp4">
+    </video>
+
+    <!-- OVERLAY -->
+    <div class="overlay"></div>
+
+    <!-- CONTENT -->
+    <div class="hero-content">
+        <h1 class="typing-text">Endonezya Turu</h1>
+        <p>Tarih ve Maviliğin Buluştuğu Nokta</p>
+
+        <a href="https://wa.me/905354402128" class="hero-btn">
+            Hemen Rezervasyon Yap
+        </a>
+    </div>
+
+    <!-- SCROLL DOWN -->
+    <div class="scroll-down">↓</div>
+
+</header>
+    <main class="container tour-detail-grid">
+        
+        <div class="tour-info">
+            <div class="tour-section">
+                <h2>🌍 Tur Hakkında</h2>
+                <p>Okyanusun ortasında, uçsuz bucaksız pirinç teraslarının ve mistik tapınakların arasında bir masal kahramanı olmaya hazır mısınız? Bali Turumuzda sadece bir tatil değil, bambaşka bir yaşam felsefesiyle tanışacaksınız. Ubud'un huzurlu ormanlarından, Seminyak'ın turkuaz plajlarına kadar her anı bir kartpostal karesi tadında geçecek bu yolculuk, ruhunuzu yenilemek için tasarlandı.</p>
+            </div>
+
+            <div class="tour-section">
+                <h2>🗺️ Gün Gün Tur Programı</h2>
+                
+                <div class="day-item">
+                    <h4>1. Gün: Merhaba Bali! Seminyak Varış</h4>
+                    <p>Havalimanında güler yüzlü ekibimiz tarafından karşılanıyor ve konforlu araçlarımızla otelimize geçiyoruz. Akşam saatlerinde meşhur Bali gün batımını izlemek üzere Jimbaran sahilinde taze deniz ürünlerinden oluşan bir akşam yemeği ile tura başlıyoruz.</p>
+                </div>
+                
+                <div class="day-item">
+                    <h4>2. Gün: Ubud'un Kalbi: Pirinç Terasları ve Maymun Ormanı</h4>
+                    <p>Sabah kahvaltısının ardından adanın ruhani merkezi Ubud'a gidiyoruz. Tegalalang pirinç teraslarında yürüyüş yapıyor, Kutsal Maymun Ormanı'nda sevimli dostlarımızı ziyaret ediyoruz. Ardından meşhur "Bali Salıncağı"nda (Bali Swing) okyanus ve orman manzarasına karşı uçuyoruz.</p>
+                </div>
+
+                <div class="day-item">
+                    <h4>3. Gün: Tapınaklar ve Mistik Ritüeller</h4>
+                    <p>Günün ilk durağı suyun kutsallığına inanılan Tirta Empul Tapınağı. Burada yerel ritüelleri gözlemleme şansı bulacağız. Ardından göl üzerindeki muhteşem görüntüsüyle Ulun Danu Beratan Tapınağı'nı ziyaret ederek günümüzü sonlandırıyoruz.</p>
+                </div>
+
+                <div class="day-item">
+                    <h4>4. Gün: Deniz, Kum ve Güneş: Nusa Penida (Ekstra)</h4>
+                    <p>Dileyen misafirlerimizle sürat motoruyla Nusa Penida adasına geçiyoruz. Sosyal medyadan tanıdığınız meşhur Kelingking Plajı (T-Rex Koyu) ve Broken Beach'te unutulmaz fotoğraflar çekip, kristal sularda şnorkel yapıyoruz.</p>
+                </div>
+
+                <div class="day-item">
+                    <h4>5. Gün: Vedalaşma ve Dönüş</h4>
+                    <p>Otelimizde alacağımız son egzotik kahvaltının ardından serbest zaman. Alışveriş için yerel pazarları gezdikten sonra havalimanına transfer ve bir başka rüya rotada buluşmak üzere vedalaşıyoruz.</p>
+                </div>
+            </div>
+
+            <div class="tour-section" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <div>
+                    <h2 style="font-size: 1.2rem;">Dahil Olan Hizmetler</h2>
+                    <ul class="service-list">
+                        <li class="included">Gidiş-Dönüş Uluslararası Uçak Biletleri</li>
+                        <li class="included">4 Gece 5 Yıldızlı Lüks Resort Konaklama</li>
+                        <li class="included">Günlük Tropikal Kahvaltılar</li>
+                        <li class="included">Özel Şoförlü ve Klimalı Araçlarla Transfer</li>
+                        <li class="included">Profesyonel Rehberlik Hizmeti</li>
+                        <li class="included">Zorunlu Seyahat Sigortası</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 style="font-size: 1.2rem;">Dahil Olmayan Hizmetler</h2>
+                    <ul class="service-list">
+                        <li class="excluded">Endonezya Kapı Vizesi (Yaklaşık $35)</li>
+                        <li class="excluded">Yurtdışı Çıkış Harcı</li>
+                        <li class="excluded">Öğle ve Akşam Yemekleri</li>
+                        <li class="excluded">Müze ve Tapınak Giriş Ücretleri</li>
+                        <li class="excluded">Kişisel Harcamalar ve Bahşişler</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <aside>
+            <div class="price-box">
+                <span>Rüya Gibi Bir Tatil!</span>
+                <p>Kişi Başı Başlayan Fiyat</p>
+                <h3>$ 250</h3>
+                <p style="margin-bottom: 20px; color: #64748b; font-size: 0.85rem;">*Vize ve uçak bileti dahil paket.</p>
+                
+                <a href="https://wa.me/905354402128" class="btn" style="width: 100%; background: #25D366; color: white; margin-bottom: 10px; font-weight: bold;">WhatsApp'tan Teklif Al</a>
+                <a href="../iletisim.html" class="btn" style="width: 100%; background: #f1f5f9; color: var(--secondary);">Detaylı Bilgi İste</a>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+            <div class="footer-col">
+                <h3 style="color: #ff9d00;">INKA TUR</h3>
+                <p>Hayat bir yolculuktur, bizimle keşfedin!</p>
+            </div>
+            <div class="footer-col">
+                <h3 style="color: #ff9d00;">Kurumsal</h3>
+                <ul style="list-style: none;">
+                    <li><a href="../hakkimizda.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Hakkımızda</a></li>
+                    <li><a href="../iletisim.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 style="color: #ff9d00;">İletişim</h3>
+                <p>📞 +90 850 241 74 28</p>
+                <p>✉️ info@inkatur.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom" style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.8rem;">
+            <p>Copyright © 2026 Inka Tur. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const hamburger = document.querySelector(".hamburger");
+    const menu = document.querySelector(".navbar .menu");
+
+    hamburger.addEventListener("click", function() {
+        menu.classList.toggle("active");
+    });
+});
+</script>
+<script>
+window.addEventListener("scroll", function() {
+  const navbar = document.querySelector(".navbar");
+  if (window.scrollY > 50) {
+    navbar.classList.add("scrolled");
+  } else {
+    navbar.classList.remove("scrolled");
+  }
+});
+</script>
+<script>
+const links = document.querySelectorAll(".menu a");
+const currentUrl = window.location.pathname;
+
+links.forEach(link => {
+  if (link.getAttribute("href") === currentUrl || 
+      (currentUrl === "/" && link.getAttribute("href") === "/")) {
+    link.classList.add("active");
+  }
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const text = "Endonezya Turu";
+  const el = document.querySelector(".typing-text");
+  const scrollDown = document.querySelector(".scroll-down");
+
+  if (!el) {
+    return;
+  }
+
+  let i = 0;
+  el.textContent = "";
+
+  function type() {
+    if (i < text.length) {
+      el.textContent += text.charAt(i);
+      i++;
+      setTimeout(type, 70);
+    }
+  }
+
+  type();
+
+  if (scrollDown) {
+    scrollDown.addEventListener("click", () => {
+      window.scrollTo({
+        top: window.innerHeight,
+        behavior: "smooth"
+      });
+    });
+  }
+});
+</script>
+</body>
+</html>
